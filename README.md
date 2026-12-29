@@ -1,4 +1,4 @@
-<p align="center">
+
   <h1 align="center">⚡ ReplayForge — Reliability Engineering Workbench</h1>
   <p align="center">
     <strong>Reproduce failures. Verify the fix. Prove correctness.</strong>
@@ -25,6 +25,47 @@
 | Local Application | http://localhost:4173 |
 
 ReplayForge currently runs as a local Docker-based engineering lab. A public production deployment is not claimed.
+
+---
+
+---
+
+<h2 align="center">📸 Application Screenshots</h2>
+
+<p align="center">
+  <b>ReplayForge — Explore the application interface and reliability experiments.</b>
+</p>
+
+### 1. Dashboard <br>
+
+<img width="1902" height="911" alt="Screenshot 2026-12-29 151148" src="https://github.com/user-attachments/assets/e20061e6-8888-410b-b446-bd8ae3eaa60d" /><br>
+
+
+### 2. Scenario Runner<br>
+
+<img width="100%" height="912" alt="image" src="https://github.com/user-attachments/assets/292f587f-2962-44ca-acdc-35435451a816" /><br>
+
+
+### 3. Run Results<br>
+
+<img width="1902" height="907" alt="image" src="https://github.com/user-attachments/assets/2d248d0c-a724-4c9f-a009-fc65d694677f" /><br> <br>
+
+<img width="1901" height="911" alt="image" src="https://github.com/user-attachments/assets/4bb5e060-7a11-4919-91f8-0364ef5f9159" /><br><br>
+
+
+
+### 4. Buggy vs Fixed Comparison<br>
+
+<img width="1902" height="907" alt="image" src="https://github.com/user-attachments/assets/9d029a95-23fd-4b0d-b3aa-3d85650b84fa" /> <br> <br>
+
+<img width="1901" height="905" alt="image" src="https://github.com/user-attachments/assets/803f4f6e-cfd5-421a-9755-1371da289188" />
+
+
+
+### 5. Experiment Details<br>
+
+<img width="1902" height="912" alt="image" src="https://github.com/user-attachments/assets/45df4615-5010-422e-9f9b-3fa885d0afb7" /> <br><br>
+
 
 ---
 
