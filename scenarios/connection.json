@@ -1,0 +1,21 @@
+{
+  "id": "connection",
+  "version": 1,
+  "definition": {
+    "target": "report-lab",
+    "mode": "fixed",
+    "workload": {
+      "size": 20,
+      "concurrency": 2,
+      "seed": 42
+    },
+    "observationMs": 30000,
+    "assertions": ["accounting", "unique-output", "completed-output", "job-output-consistency"],
+    "name": "Connection interruption",
+    "description": "Interrupt dependency responses, then restore and observe retries.",
+    "fault": {
+      "type": "connection",
+      "durationMs": 1250
+    }
+  }
+}

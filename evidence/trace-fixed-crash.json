@@ -1,0 +1,2464 @@
+{
+  "traceId": "47290588d0d78adcf480c52eff9c898d",
+  "verification": "Real experiment trace from native Jaeger 2.23.0",
+  "data": {
+    "data": [
+      {
+        "traceID": "47290588d0d78adcf480c52eff9c898d",
+        "spans": [
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "b6fac39cca796230",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264556000,
+            "duration": 5723,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-001"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "502e85840da54232",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264557000,
+            "duration": 6242,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-002"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "b0040e3f87a45771",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264568000,
+            "duration": 5290,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-004"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "b89bfe6aaa9eec0d",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264567000,
+            "duration": 7451,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-003"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "ad67b8989082aba1",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264579000,
+            "duration": 5500,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-005"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "38fb2ca5ea23adf1",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264582000,
+            "duration": 6798,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-006"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "f16716ac1650c356",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264593000,
+            "duration": 4895,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-007"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "0ca9d17c6c43089c",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264594000,
+            "duration": 6311,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-008"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "4e54b6c746a2c978",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "8f6397cfcd8af63d"
+              }
+            ],
+            "startTime": 1798400264602000,
+            "duration": 44,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "7be1d402a83e3b2e",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264604000,
+            "duration": 5475,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-009"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "efcd6ddb0902eaf1",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264606000,
+            "duration": 4593,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-010"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "317352b2ceceb524",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264614000,
+            "duration": 4175,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-011"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "ab996443dda10189",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264615000,
+            "duration": 9007,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-012"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "a19af19afaeb89ee",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264624000,
+            "duration": 13465,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-013"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "abff9ba1b81d5293",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264629000,
+            "duration": 11026,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-014"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "80369d72402ebfc1",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264642000,
+            "duration": 4233,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-015"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "8f6397cfcd8af63d",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264584000,
+            "duration": 50840,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-001"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "b8046cefe9275cda",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264644000,
+            "duration": 6358,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-016"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "5add5298771ad679",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264652000,
+            "duration": 7089,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-017"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "a9ed7b35f3963435",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264655000,
+            "duration": 4733,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-018"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "8f68c147403bc0d2",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264664000,
+            "duration": 4896,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-019"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "69aff421f1dcf88b",
+            "flags": 1,
+            "operationName": "sample.accept",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400264665000,
+            "duration": 8388,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-020"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "5dd5cf0494bb4245",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "29de28f2bbdbb157"
+              }
+            ],
+            "startTime": 1798400265925000,
+            "duration": 84,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "29de28f2bbdbb157",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400265891000,
+            "duration": 85628,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 2
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-001"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "891847058144bd00",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "184b88297ff7cac1"
+              }
+            ],
+            "startTime": 1798400265997000,
+            "duration": 65,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "184b88297ff7cac1",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400265995000,
+            "duration": 20275,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-002"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "141af60fc155a4ef",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "b4cf5a32290409e7"
+              }
+            ],
+            "startTime": 1798400266030000,
+            "duration": 52,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "b4cf5a32290409e7",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266028000,
+            "duration": 19790,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-003"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "a0cc56b093bd7396",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "28c018c17da5ca98"
+              }
+            ],
+            "startTime": 1798400266060000,
+            "duration": 58,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "28c018c17da5ca98",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266057000,
+            "duration": 22328,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-004"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "ffac9459a5445d9d",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "d9a846358b4658e8"
+              }
+            ],
+            "startTime": 1798400266093000,
+            "duration": 74,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "d9a846358b4658e8",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266091000,
+            "duration": 20677,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-005"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "3b982fd9fb89d4b9",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "64cd166f5e156228"
+              }
+            ],
+            "startTime": 1798400266127000,
+            "duration": 59,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "64cd166f5e156228",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266123000,
+            "duration": 25025,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-006"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "3db11dfe9ccd8189",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "248b48d59d6a84b3"
+              }
+            ],
+            "startTime": 1798400266155000,
+            "duration": 62,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "248b48d59d6a84b3",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266154000,
+            "duration": 13189,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-007"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "96abe8bcc6370dd6",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "a259f8b73af02e19"
+              }
+            ],
+            "startTime": 1798400266178000,
+            "duration": 120,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "a259f8b73af02e19",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266177000,
+            "duration": 24443,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-008"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "be6d82b56fcd05d4",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "cb17534b6bb3fee7"
+              }
+            ],
+            "startTime": 1798400266212000,
+            "duration": 72,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "cb17534b6bb3fee7",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266210000,
+            "duration": 19970,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-009"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "1a82b46c00badfb8",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "e843d05849eb9a1b"
+              }
+            ],
+            "startTime": 1798400266260000,
+            "duration": 194,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "e843d05849eb9a1b",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266259000,
+            "duration": 18588,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-010"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "03def8d51a4522e0",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "8be1fd86a5c0e9cf"
+              }
+            ],
+            "startTime": 1798400266297000,
+            "duration": 133,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "8be1fd86a5c0e9cf",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266291000,
+            "duration": 20998,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-011"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "0319154d391dd201",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "1db4c04736bc0c93"
+              }
+            ],
+            "startTime": 1798400266319000,
+            "duration": 115,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "1db4c04736bc0c93",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266318000,
+            "duration": 13683,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-012"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "1ab99ac15f18c0ef",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "aa52f68190219dda"
+              }
+            ],
+            "startTime": 1798400266345000,
+            "duration": 94,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "aa52f68190219dda",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266338000,
+            "duration": 20839,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-013"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "b3a69277819c8ad8",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "75228c61d53dc251"
+              }
+            ],
+            "startTime": 1798400266366000,
+            "duration": 68,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "75228c61d53dc251",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266364000,
+            "duration": 15358,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-014"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "ac6214f9d2b48448",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "83bbfdf1e0e31550"
+              }
+            ],
+            "startTime": 1798400266460000,
+            "duration": 121,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "83bbfdf1e0e31550",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266458000,
+            "duration": 17449,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-015"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "06648db2ce0e609d",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "b6dd8f7a58b1a886"
+              }
+            ],
+            "startTime": 1798400266499000,
+            "duration": 62,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "b6dd8f7a58b1a886",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266484000,
+            "duration": 56099,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-016"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "13b328a62a8f7cae",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "bdbc84a2934ae86d"
+              }
+            ],
+            "startTime": 1798400266552000,
+            "duration": 64,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "bdbc84a2934ae86d",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266549000,
+            "duration": 28625,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-017"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "b5c6ea52cc0efe9a",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "0743eb4c26b73bb2"
+              }
+            ],
+            "startTime": 1798400266592000,
+            "duration": 131,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "0743eb4c26b73bb2",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266588000,
+            "duration": 21278,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-018"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "5cbf4366fbe71e01",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "48d880da763cfc53"
+              }
+            ],
+            "startTime": 1798400266615000,
+            "duration": 58,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "48d880da763cfc53",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266614000,
+            "duration": 15976,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-019"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "95ceff2d0f8e202b",
+            "flags": 1,
+            "operationName": "sample.dependency",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "64b652bbfa03bf15"
+              }
+            ],
+            "startTime": 1798400266638000,
+            "duration": 56,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "64b652bbfa03bf15",
+            "flags": 1,
+            "operationName": "sample.worker.attempt",
+            "references": [
+              {
+                "refType": "CHILD_OF",
+                "traceID": "47290588d0d78adcf480c52eff9c898d",
+                "spanID": "412f72972630bfbc"
+              }
+            ],
+            "startTime": 1798400266636000,
+            "duration": 11610,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "attempt",
+                "type": "int64",
+                "value": 1
+              },
+              {
+                "key": "request_id",
+                "type": "string",
+                "value": "report-020"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p2",
+            "warnings": null
+          },
+          {
+            "traceID": "47290588d0d78adcf480c52eff9c898d",
+            "spanID": "412f72972630bfbc",
+            "flags": 1,
+            "operationName": "runner.experiment",
+            "references": [],
+            "startTime": 1798400263594000,
+            "duration": 3177672,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "mode",
+                "type": "string",
+                "value": "fixed"
+              },
+              {
+                "key": "run_id",
+                "type": "string",
+                "value": "e37ff8fe-6490-48f2-8965-a841cbb3f594"
+              },
+              {
+                "key": "scenario",
+                "type": "string",
+                "value": "Crash after commit"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p3",
+            "warnings": null
+          }
+        ],
+        "processes": {
+          "p1": {
+            "serviceName": "replayforge-sample-api",
+            "tags": [
+              {
+                "key": "service.version",
+                "type": "string",
+                "value": "1.0.0"
+              }
+            ]
+          },
+          "p2": {
+            "serviceName": "replayforge-sample-worker",
+            "tags": [
+              {
+                "key": "service.version",
+                "type": "string",
+                "value": "1.0.0"
+              }
+            ]
+          },
+          "p3": {
+            "serviceName": "replayforge-runner",
+            "tags": [
+              {
+                "key": "service.version",
+                "type": "string",
+                "value": "1.0.0"
+              }
+            ]
+          }
+        },
+        "warnings": null
+      }
+    ],
+    "total": 0,
+    "limit": 0,
+    "offset": 0,
+    "errors": null
+  }
+}

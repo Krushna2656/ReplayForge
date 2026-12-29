@@ -1,0 +1,90 @@
+name: replayforge
+x-app: &app
+  build: .
+  init: true
+  restart: "no"
+  environment: &lab-env
+    CONTROL_DATABASE_URL: postgresql://rf_control:rf_control_dev@postgres:5432/replayforge_control
+    SAMPLE_DATABASE_URL: postgresql://rf_sample:rf_sample_dev@postgres:5432/replayforge_sample
+    OBSERVER_DATABASE_URL: postgresql://rf_observer:rf_observer_dev@postgres:5432/replayforge_sample
+    LAB_HOST: 0.0.0.0
+    SAMPLE_URL: http://sample:4201
+    TOXIPROXY_URL: http://toxiproxy:8474
+    PROXY_LISTEN: 0.0.0.0:4202
+    PROXY_UPSTREAM: sample:4201
+    DEPENDENCY_URL: http://toxiproxy:4202/internal/dependency
+    OTEL_EXPORTER_OTLP_TRACES_ENDPOINT: ${OTEL_EXPORTER_OTLP_TRACES_ENDPOINT:-}
+    TRACE_VIEWER_URL: ${TRACE_VIEWER_URL:-}
+services:
+  postgres:
+    image: postgres:17.12-bookworm
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: rf_local_admin
+      POSTGRES_DB: postgres
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./infra/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d postgres"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  toxiproxy:
+    image: ghcr.io/shopify/toxiproxy:2.12.0
+  migrate:
+    <<: *app
+    command: ["sh", "-c", "pnpm migrate && pnpm seed"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+  sample:
+    <<: *app
+    command: ["node", "--import", "tsx", "apps/sample/api.ts"]
+    environment:
+      <<: *lab-env
+      CONTROL_DATABASE_URL: ""
+      OBSERVER_DATABASE_URL: ""
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+  control:
+    <<: *app
+    command: ["node", "--import", "tsx", "apps/control-api/index.ts"]
+    environment:
+      <<: *lab-env
+      SAMPLE_DATABASE_URL: ""
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      sample:
+        condition: service_started
+  runner:
+    <<: *app
+    command: ["node", "--import", "tsx", "apps/runner/index.ts"]
+    stop_grace_period: 15s
+    restart: on-failure
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      sample:
+        condition: service_started
+      toxiproxy:
+        condition: service_started
+  web:
+    <<: *app
+    environment:
+      CONTROL_API_PROXY: http://control:4200
+    command: ["pnpm", "dev:web", "--host", "0.0.0.0"]
+    ports:
+      - "127.0.0.1:4173:4173"
+    depends_on:
+      control:
+        condition: service_started
+  jaeger:
+    image: cr.jaegertracing.io/jaegertracing/jaeger:2.23.0
+    profiles: ["telemetry"]
+    ports:
+      - "127.0.0.1:16686:16686"
+volumes:
+  pgdata:

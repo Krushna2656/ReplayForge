@@ -1,0 +1,64 @@
+{
+  "verification": "Actual Jaeger collector response",
+  "traceId": "e58f4721f6dcf18ab68aaaf0d359bb93",
+  "data": {
+    "data": [
+      {
+        "traceID": "e58f4721f6dcf18ab68aaaf0d359bb93",
+        "spans": [
+          {
+            "traceID": "e58f4721f6dcf18ab68aaaf0d359bb93",
+            "spanID": "bc00200302d0ddd0",
+            "flags": 1,
+            "operationName": "collector.verification",
+            "references": [],
+            "startTime": 1798400240082000,
+            "duration": 347,
+            "tags": [
+              {
+                "key": "otel.scope.name",
+                "type": "string",
+                "value": "replayforge"
+              },
+              {
+                "key": "synthetic",
+                "type": "bool",
+                "value": true
+              },
+              {
+                "key": "verified",
+                "type": "string",
+                "value": "local"
+              },
+              {
+                "key": "span.kind",
+                "type": "string",
+                "value": "internal"
+              }
+            ],
+            "logs": [],
+            "processID": "p1",
+            "warnings": null
+          }
+        ],
+        "processes": {
+          "p1": {
+            "serviceName": "replayforge-collector-check",
+            "tags": [
+              {
+                "key": "service.version",
+                "type": "string",
+                "value": "1.0.0"
+              }
+            ]
+          }
+        },
+        "warnings": null
+      }
+    ],
+    "total": 0,
+    "limit": 0,
+    "offset": 0,
+    "errors": null
+  }
+}

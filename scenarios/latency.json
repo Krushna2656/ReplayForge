@@ -1,0 +1,22 @@
+{
+  "id": "latency",
+  "version": 1,
+  "definition": {
+    "target": "report-lab",
+    "mode": "fixed",
+    "workload": {
+      "size": 20,
+      "concurrency": 2,
+      "seed": 42
+    },
+    "observationMs": 30000,
+    "assertions": ["accounting", "unique-output", "completed-output", "job-output-consistency"],
+    "name": "Dependency latency",
+    "description": "Delay the sample dependency response through Toxiproxy.",
+    "fault": {
+      "type": "latency",
+      "latencyMs": 350,
+      "durationMs": 1500
+    }
+  }
+}
